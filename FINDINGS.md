@@ -30,7 +30,7 @@ A fresh second collection and independent check both passed. All **65 first/fres
 
 The current native task generator explicitly differs from the historical paper collection in its allowed split points. These are new native environments, not exact original instances. The fixed policies include hindsight/reference and authored hybrid controls; they are not model decisions, and no model ranking is established here. There is no funding, advising, real-world deployment or original-author endorsement claim.
 
-The practical next step is a score receipt: show the unchanged allocation and worker earnings alongside the original score, reporting-unit sweep and dimensionless companion. Its purpose is to make an evaluation convention inspectable before someone interprets a score as a preference. Website implementation, native interaction testing and hosting remain pending; the study is not yet marked published.
+The implemented score receipt shows the unchanged allocation and worker earnings alongside the original score, reporting-unit sweep and dimensionless companion. Its purpose is to make an evaluation convention inspectable before someone interprets a score as a preference. The interactive website has been published with native interaction checks and actual artifact/committed/hosted byte verification. Manual accessibility and performance-report gaps remain documented separately; publication does not establish full accessibility coverage.
 
 ## Reproduce
 
