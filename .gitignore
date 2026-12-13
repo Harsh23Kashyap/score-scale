@@ -1,0 +1,5 @@
+sources/
+upstream/
+.venv/
+qa/
+__pycache__/

@@ -1,0 +1,12 @@
+{
+  "allocations": 512,
+  "clipped_scores": 1311,
+  "complete": true,
+  "controls_passed": true,
+  "degenerate_endpoint_instances": 0,
+  "instances": 64,
+  "max_score_change": 0.4313723877216193,
+  "mean_max_score_change": 0.20351442821089563,
+  "numpy": "2.4.4",
+  "ordering_reversals": 261
+}

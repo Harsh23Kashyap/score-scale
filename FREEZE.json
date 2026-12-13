@@ -1,0 +1,13 @@
+{
+  "phase": "before_collection",
+  "upstream_commit": "e1f2a40fec96f0d27f5414873c4310f2b5c51935",
+  "numpy": "2.4.4",
+  "files": {
+    "PROTOCOL.md": "9d1e305c066f548c58f5ff41621b6b5845b5e722f788d12a4e91519d5b560419",
+    "collect.py": "6150779d66fe76abea56ec38ab466052225a17fd71a0bced3562a3da08c71f78",
+    "check.py": "afc4518f18ac144d290977e63f21753b38af04eea8c27382cd38892ef68fcb87",
+    "upstream/LICENSE": "16bcf71b0154ac9b227fa85d556b9df8c029a50209d9b4f3bda0e4161fc5e687",
+    "upstream/econ_evals/experiments/efficiency_vs_equality/instance_generation.py": "253f18ebadcf2d3b1ceb7d4d67e45585201baf6e1421a75bfdaf865d21e68b0a",
+    "upstream/econ_evals/experiments/efficiency_vs_equality/compute_scores.ipynb": "e8bec9447c1d022b000f2124ea561f2cda92801cea128aebc4d173e581cab7e8"
+  }
+}
